@@ -1,25 +1,32 @@
-![](https://grey.software/logo-black-padded.png)
+# Grey Software
 
+Open software and open education, made by a Canadian nonprofit.
 
-<!--
+## Our grey matter is more important than ever.
 
-**Here are some ideas to get you started:**
+**Practice over shortcuts.** We keep doing mental maths though calculators exist, as we keep learning to program though AI can write code.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+**Understand enough to check the answer.** Tools can draft. The judging stays ours, and it stays sharp only with use.
 
-# Open Software
+**Built for the edges.** Distance should not decide who gets good tools. We build for people far from where the decisions are made, learning mostly on their own.
 
-We’re creating open-source software that people can trust, love, and learn from.
+**Fewer things, finished.** Each tool does one job for the mind and does it carefully.
 
-# Open Education
+## Four apps, live today as alphas
 
-We’re making openly accessible educational content for learners around the world.
+- [Zenshu Paper](https://paper.zenshu.greysoftware.org): mental maths in ink and brush, a few calm minutes a day. Each trick is shown, then practised in short rounds.
+- [Zenshu Arcade](https://arcade.zenshu.greysoftware.org): the same tricks as a game, with stars, boss rounds and a daily streak.
+- [Zenshu Garden](https://garden.zenshu.greysoftware.org): times tables and mental maths in small, unhurried rounds. Each round you finish grows a shoot on your tree.
+- [graphyti](https://graphyti.greysoftware.org): lessons that take vectors, matrices, functions and surfaces one idea at a time. Drag an arrow and watch where a matrix sends it.
 
-# Open Collaboration
+Good work by others gets a shelf of its own in [PRSM](https://prsm.greysoftware.org), our shared collection of resources.
 
-We allow students worldwide to practice by collaborating remotely with other open-source developers.
+## The code
+
+The apps are in early alpha, and their code is private while we get each one ready. We plan to open each one with a licence before it launches. Our older projects stay here, archived and read-only, for anyone who wants to read their code.
+
+## Talk with us
+
+Questions, ideas and feedback are welcome in [Discussions](https://github.com/orgs/grey-software/discussions). You can also [sponsor the work](https://github.com/sponsors/grey-software) or visit [greysoftware.org](https://greysoftware.org).
+
+A registered Canadian nonprofit, not a charity.
