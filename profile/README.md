@@ -1,25 +1,13 @@
-![](https://grey.software/logo-black-padded.png)
+# Grey Software
 
+Grey Software is a Canadian nonprofit that makes calm, careful learning tools for keeping a mind sharp.
 
-<!--
+- [Zenshu](https://paper.zenshu.greysoftware.org) is mental maths practice, on paper or as a game.
+- [graphyti](https://graphyti.greysoftware.org) lets you explore formulas as shapes in three dimensions.
+- [PRSM](https://prsm.greysoftware.org) is a place to collect and sort what you learn.
 
-**Here are some ideas to get you started:**
+The apps are in early alpha. Their code is private while we get each one ready, and we plan to open each one with a licence before it launches.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Questions, ideas and feedback are welcome in [Discussions](https://github.com/orgs/grey-software/discussions). Our older projects stay here, archived and read-only, for anyone who wants to read their code.
 
-# Open Software
-
-We’re creating open-source software that people can trust, love, and learn from.
-
-# Open Education
-
-We’re making openly accessible educational content for learners around the world.
-
-# Open Collaboration
-
-We allow students worldwide to practice by collaborating remotely with other open-source developers.
+Website: [greysoftware.org](https://greysoftware.org)
